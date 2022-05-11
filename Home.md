@@ -1,14 +1,11 @@
-Welcome to the GGSE-Wiki wiki!
-< Short introduction >
+Welcome to the GGSE-Wiki wiki! <br/>
+_< Short introduction here >_
 
-**Agile in distributed settings**
-\\ Irene
+**Agile in distributed settings** > Irene
 
-**Challenges in agile development in a distributed setting**
-\\Irene
+**Challenges in agile development in a distributed setting** > Irene
 
-**Common cultural differences in distributed SE development**
-\\Samantha
+**Common cultural differences in distributed SE development** > Samantha <br/>
 Distributed software engineering comes with the collaboration of people with different cultures and habits. This means that the ability to cover these cultural differences can lead to better understanding within a team..
 Hofstede made a distinction of six types of cultural dimensions (Van Solingen, 2022).
 * Power distance index: to what level do individuals accept hierarchy and use of powers within the organisation?
@@ -22,8 +19,6 @@ Another general cultural difference is language. While English is the standard l
 
 From research it can be concluded that the attitude towards time spent on working and deadlines are opposed to each other. At the start  of a project, people from the Middle-East will spend time getting to know each other, while people from the US are more focused on the deadline and start working quickly with less focus on getting to know their colleagues (Patel, Lawson-Johnson & Patel, 2009). This influences the outcome of the final product as the team did not understand each other from the beginning and thus leads to complexities in communication and collaboration.
 
-**Mitigation of cultural differences related to communication, coordination and control**
-\\Eduard
+**Mitigation of cultural differences related to communication, coordination and control** > Eduard
 
-**Scrum phases affected by cultural differences**
-\\Mirijam
+**Scrum phases affected by cultural differences** > Mirijam
