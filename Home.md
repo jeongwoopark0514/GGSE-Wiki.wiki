@@ -7,13 +7,24 @@ Agile is a well-known term in software engineering, but what is it exactly? Base
 
 While lots of companies are adopting agile methodology, globalisation is also taking place in the IT industry. Tight budgets, limited resources, and time constraints have motivated many companies to explore global sourcing [https://link.springer.com/chapter/10.1007/978-3-642-12442-6_1]. As a result, companies could gain more benefits, but also need to face new problems related to communication, coordination, collaboration, etc.
 
-Unfortunately, there is no fixed agile method to apply to distributed setting as of yet  [https://link.springer.com/chapter/10.1007/978-3-642-12442-6_1]. We can still learn from additional tips suggested by [https://ieeexplore.ieee.org/abstract/document/4777400?casa_token=G94JtAZngJkAAAAA:exaDOHPgLeTaiKyxCqWhTWCgAgbWVZoj4AO6mcOJiNtvMMbdIhIgxpET9CBVjnKPR9fk3Odk_g].
+Unfortunately, there is no fixed agile method to apply to distributed setting as of yet  [https://link.springer.com/chapter/10.1007/978-3-642-12442-6_1] due to compatibility issues. We can still learn from additional tips suggested by [https://ieeexplore.ieee.org/abstract/document/4777400?casa_token=G94JtAZngJkAAAAA:exaDOHPgLeTaiKyxCqWhTWCgAgbWVZoj4AO6mcOJiNtvMMbdIhIgxpET9CBVjnKPR9fk3Odk_g].
 1. Document appropriately whenever necessary.
 2. Customer Proxy should interact and communicate well with both technical and business project members.
 3. Adjust work schedules to reduce time-related issues coming from the time differences.
 4. Use message boards or Wiki instead of email.
  
 **Challenges in agile development in a distributed setting** > Irene
+
+There are challenges coming from the distributed environment itself. Distributed settings bring problems such as Strategic issues, Cultural issues, Inadequate communication, Knowledge management, Project and process management issues, Technical issues, and Risk Management [https://arxiv.org/ftp/arxiv/papers/1006/1006.1955.pdf]. 
+
+There are also challenges coming from the compatibility between agile and distributed setting [same as above]. 
+1. Documentation: Offshore organizations favor the detailed requirements or designs are sent offshore to be constructed while agile teams tend to downplay documentation.
+2. Pair programming: This is not possible in distributed environment.
+3. Different working hours: No overlapping working hour can be a problem.
+4. Training on teams: It is hard to train new people when it is fully remote. Cultural differences can also make it more difficult.
+5. Distribution of work: Work distribution should not take place according to the location.
+
+Besides these issues, there are other challenges such as lack of team cohesion, formal and informal agreement, and so on [https://cacm.acm.org/magazines/2006/10/5816-can-distributed-software-development-be-agile/fulltext].
 
 **Common cultural differences in distributed SE development** > Samantha <br/>
 Distributed software engineering comes with the collaboration of people with different cultures and habits. This means that the ability to cover these cultural differences can lead to better understanding within a team..
