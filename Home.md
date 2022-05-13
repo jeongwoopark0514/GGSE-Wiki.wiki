@@ -49,12 +49,14 @@ Scrum is an empirical approach, that uses a backlog, containing a list of items 
 During each of these cycles cultural differences between teams or individuals in teams can impact the productivity of the method. [https://billlewistraining.com/wp-content/uploads/2017/02/PMP-Agile-Study-Materials.pdf]
 
 In the following cultural differences are commonly present in distributed SE development Scrum events:
-* During the daily scrum meetings, specifically at the beginning of the development, people from an Asian cultures take time to open up. Whereas people from Western cultures are more open. This can result in short daily meetings, that take only a couple of minutes
-
 | Scrum event | Cultural difference | Effect | Solution|
 |-----|---------|--------------------------|-----------------------------|
+| Backlog | Misunderstandings of requirements. | In the worst case the misunderstanding may not have been noticed until the demo. | Product owners have to ask follow-up questions. |
 | Daily Scrum   | During the daily scrum meetings, specifically at the beginning of the development, people from an Asian cultures take time to open up and tell about their tasks and impediments. Whereas people from Western cultures are more open. | This can result in short daily meetings, that take only a couple of minutes | Encourage the team to open up and communicate outside of the the meetings. |
+<!-- | Sprint planning | Time-zone difference can make it difficult to arrange longer meetings. Furthermore, cultural and language differences can cause silence of some participants. Lastly, if the webcam is turned off, it can be hard to recognize speakers. | Due to the time difference and the length of the meetings. People that have the meeting at the end of a work day have to continue dividing the backlog the next day, whereas people that have the meeting at the beginning of the day have the rest of the day to work. Furthermore, people from Asian cultures tend to not ask enough. Whereas people from Western cultures see the Sprint planning as an opportunity to transfor business-related knowledge. | Encourage the team to ask questions, pursue team members to ask whether they have questions. Team members get used to the meeting times and way of planning, which improves effectiveness of the Sprint planning meetings. | -->
+
 | Sprint planning | Time-zone difference can make it difficult to arrange longer meetings. Furthermore, cultural and language differences can cause silence of some participants. Lastly, if the webcam is turned off, it can be hard to recognize speakers. | Due to the time difference and the length of the meetings. People that have the meeting at the end of a work day have to continue dividing the backlog the next day, whereas people that have the meeting at the beginning of the day have the rest of the day to work. Furthermore, people from Asian cultures tend to not ask enough. Whereas people from Western cultures see the Sprint planning as an opportunity to transfor business-related knowledge. | Encourage the team to ask questions, pursue team members to ask whether they have questions. Team members get used to the meeting times and way of planning, which improves effectiveness of the Sprint planning meetings. |
-| Sprint review | | | |
-| Sprint retrospective | | | |
+
+| Sprint retrospective |  | | |
+
 
