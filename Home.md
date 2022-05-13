@@ -56,5 +56,7 @@ In the following cultural differences are commonly present in distributed SE dev
 | Sprint planning | Cultural and language differences can cause silence of some participants. | People from Asian cultures tend to not ask enough. Whereas people from Western cultures see the Sprint planning as an opportunity to transfor business-related knowledge. | Give a possibility for team members from all sites to participate, to ask clarifications, to understand tasks and to commit to common goals. |
 <!--| Sprint retrospective |  | | | -->
 
-<!-- | Sprint planning | Time-zone difference can make it difficult to arrange longer meetings. Furthermore, cultural and language differences can cause silence of some participants. Lastly, if the webcam is turned off, it can be hard to recognize speakers. | Due to the time difference and the length of the meetings. People that have the meeting at the end of a work day have to continue dividing the backlog the next day, whereas people that have the meeting at the beginning of the day have the rest of the day to work. Furthermore, people from Asian cultures tend to not ask enough. Whereas people from Western cultures see the Sprint planning as an opportunity to transfor business-related knowledge. | Encourage the team to ask questions, pursue team members to ask whether they have questions. Team members get used to the meeting times and way of planning, which improves effectiveness of the Sprint planning meetings. | -->
+
+[https://onlinelibrary.wiley.com/doi/abs/10.1002/spip.402?casa_token=d8IgrRjctt0AAAAA:XthAK8YYhyJA4gzyUF-ikku49cqJyslddaPmtOQC4FGl8A6YUoD-kgFcCw7Dz9uJhXK534N0yIvygkk]
+[https://ieeexplore.ieee.org/document/6606664?arnumber=6606664]
 
