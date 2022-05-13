@@ -43,4 +43,9 @@ From research it can be concluded that the attitude towards time spent on workin
 **Mitigation of cultural differences related to communication, coordination and control** > Eduard
 
 **Scrum phases affected by cultural differences** > Mirijam
+Agile is a manifesto that is like a compass. One can always adhere to the Agile methodology, by following its principles, no matter the method. One of the agile methods is Scrum. 
+
+Scrum is an empirical approach, that uses a backlog, containing a list of items that need to be implemented. The whole development process consists of sprints which are development cycles. In the Sprint planning, the issues that are to be worked in during the sprint are discussed. At the end of each Sprint is the Sprint review and Sprint retrospective. During the review the outcome of the Sprint is inspected and future adaptations are determined. The purpose of the Sprint retrospective is to plan ways to increase quality and effectiveness. Lastly, there are daily scrums during which progress toward the Sprint Goal is inspected and the Sprint Backlog is adapted as necessary, adjusting the upcoming planned work. 
+During each of these cycles cultural differences between teams or individuals in teams can impact the productivity of the method. [https://billlewistraining.com/wp-content/uploads/2017/02/PMP-Agile-Study-Materials.pdf]
+
 
