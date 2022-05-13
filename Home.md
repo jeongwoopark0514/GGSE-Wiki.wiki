@@ -59,4 +59,5 @@ In the following cultural differences are commonly present in distributed SE dev
 
 [https://onlinelibrary.wiley.com/doi/abs/10.1002/spip.402?casa_token=d8IgrRjctt0AAAAA:XthAK8YYhyJA4gzyUF-ikku49cqJyslddaPmtOQC4FGl8A6YUoD-kgFcCw7Dz9uJhXK534N0yIvygkk]
 [https://ieeexplore.ieee.org/document/6606664?arnumber=6606664]
+[https://www.researchgate.net/publication/221016340_Using_Scrum_in_Distributed_Agile_Development_A_Multiple_Case_Study]
 
