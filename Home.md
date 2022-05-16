@@ -51,8 +51,8 @@ In the following cultural differences are commonly present in distributed SE dev
 | Scrum event | Cultural difference | Effect | Solution|
 |-----|---------|--------------------------|-----------------------------|
 | Backlog | Misunderstandings of requirements. | In the worst case the misunderstanding may not have been noticed until the demo. | Product owners have to ask follow-up questions. |
-| Daily Scrum   | During the daily scrum meetings, specifically at the beginning of the development, people from an Asian cultures take time to open up and tell about their tasks and impediments. Whereas people from Western cultures are more open. | This can result in short daily meetings, that take only a couple of minutes | Encourage the team to open up and communicate outside of the the meetings. |
-| Sprint planning | Cultural and language differences can cause silence of some participants. | People from Asian cultures tend to not ask enough. Whereas people from Western cultures see the Sprint planning as an opportunity to transfor business-related knowledge. | Give a possibility for team members from all sites to participate, to ask clarifications, to understand tasks and to commit to common goals. |
+| Daily Scrum   | During the daily scrum meetings, specifically at the beginning of the development, people from an Asian cultures take time to open up and tell about their tasks and impediments. Whereas people from Western cultures are more open (Paasivara, 2008). | This can result in short daily meetings, that take only a couple of minutes | Encourage the team to open up and communicate outside of the the meetings. |
+| Sprint planning | Cultural and language differences can cause silence or misunderstandings of some participants. | People from Asian cultures tend to not ask enough. Whereas people from Western cultures see the Sprint planning as an opportunity to transfor business-related knowledge. Furthermore, some cultures tend to speak more directly whereas other cultures prefer to have more small talk (Paasivara, 2013) | Give a possibility for team members from all sites to participate, to ask clarifications, to understand tasks and to commit to common goals. |
 
 **References** <br/>
 Dafoulas, G., & Macaulay, L. (2002). Investigating cultural differences in virtual software teams. The Electronic Journal of Information Systems in Developing Countries, 7(1), 1-14. <br/>
@@ -73,7 +73,7 @@ Ramesh, B., Cao, L., Mohan, K., & Xu, P. (2006). Can distributed software develo
 
 Paasivaara, M., Durasiewicz, S., & Lassenius, C. (2008). Using scrum in a globally distributed project: A case study. Software Process: Improvement and Practice, 13(6), 527–544. https://doi.org/10.1002/spip.402
 
-Paasivaara, M., Durasiewicz, S., & Lassenius, C. (2009). Using Scrum in Distributed Agile Development: A Multiple Case Study. 2009 Fourth IEEE International Conference on Global Software Engineering, 195–204. https://doi.org/10.1109/ICGSE.2009.27
+<!-- Paasivaara, M., Durasiewicz, S., & Lassenius, C. (2009). Using Scrum in Distributed Agile Development: A Multiple Case Study. 2009 Fourth IEEE International Conference on Global Software Engineering, 195–204. https://doi.org/10.1109/ICGSE.2009.27 -->
 
 Paasivaara, M., Lassenius, C., Damian, D., Räty, P., & Schröter, A. (2013). Teaching students global software engineering skills using distributed Scrum. 2013 35th International Conference on Software Engineering (ICSE), 1128–1137. https://doi.org/10.1109/ICSE.2013.6606664
 
