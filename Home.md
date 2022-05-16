@@ -45,7 +45,7 @@ From research it can be concluded that the attitude towards time spent on workin
 Agile is a manifesto that is like a compass. One can always adhere to the Agile methodology, by following its principles, no matter the method. One of the agile methods is Scrum. 
 
 Scrum is an empirical approach, that uses a backlog, containing a list of items that need to be implemented. The whole development process consists of sprints which are development cycles. The Sprint consist of Scrum events; in the Sprint planning, the issues that are to be worked in during the sprint are discussed. At the end of each Sprint is the Sprint review and Sprint retrospective. During the review the outcome of the Sprint is inspected and future adaptations are determined. The purpose of the Sprint retrospective is to plan ways to increase quality and effectiveness. Lastly, there are daily scrums during which progress toward the Sprint Goal is inspected and the Sprint Backlog is adapted as necessary, adjusting the upcoming planned work. 
-During each of these cycles cultural differences between teams or individuals in teams can impact the productivity of the method. [https://billlewistraining.com/wp-content/uploads/2017/02/PMP-Agile-Study-Materials.pdf]
+During each of these cycles cultural differences between teams or individuals in teams can impact the productivity of the method (Scrum. Org, 2022). 
 
 In the following cultural differences are commonly present in distributed SE development Scrum events:
 | Scrum event | Cultural difference | Effect | Solution|
@@ -53,12 +53,6 @@ In the following cultural differences are commonly present in distributed SE dev
 | Backlog | Misunderstandings of requirements. | In the worst case the misunderstanding may not have been noticed until the demo. | Product owners have to ask follow-up questions. |
 | Daily Scrum   | During the daily scrum meetings, specifically at the beginning of the development, people from an Asian cultures take time to open up and tell about their tasks and impediments. Whereas people from Western cultures are more open. | This can result in short daily meetings, that take only a couple of minutes | Encourage the team to open up and communicate outside of the the meetings. |
 | Sprint planning | Cultural and language differences can cause silence of some participants. | People from Asian cultures tend to not ask enough. Whereas people from Western cultures see the Sprint planning as an opportunity to transfor business-related knowledge. | Give a possibility for team members from all sites to participate, to ask clarifications, to understand tasks and to commit to common goals. |
-<!--| Sprint retrospective |  | | | -->
-
-
-[https://onlinelibrary.wiley.com/doi/abs/10.1002/spip.402?casa_token=d8IgrRjctt0AAAAA:XthAK8YYhyJA4gzyUF-ikku49cqJyslddaPmtOQC4FGl8A6YUoD-kgFcCw7Dz9uJhXK534N0yIvygkk]
-[https://ieeexplore.ieee.org/document/6606664?arnumber=6606664]
-[https://www.researchgate.net/publication/221016340_Using_Scrum_in_Distributed_Agile_Development_A_Multiple_Case_Study]
 
 **References** <br/>
 Dafoulas, G., & Macaulay, L. (2002). Investigating cultural differences in virtual software teams. The Electronic Journal of Information Systems in Developing Countries, 7(1), 1-14. <br/>
@@ -76,3 +70,12 @@ Phalnikar, R., Deshpande, V.S., & Joshi, S.D. (2009). Applying Agile Principles 
 Shrivastava, S.V., & Date, H. (2010). Distributed Agile Software Development: A Review. ArXiv, abs/1006.1955.
 
 Ramesh, B., Cao, L., Mohan, K., & Xu, P. (2006). Can distributed software development be agile? Commun. ACM, 49, 41-46.
+
+Paasivaara, M., Durasiewicz, S., & Lassenius, C. (2008). Using scrum in a globally distributed project: A case study. Software Process: Improvement and Practice, 13(6), 527–544. https://doi.org/10.1002/spip.402
+
+Paasivaara, M., Durasiewicz, S., & Lassenius, C. (2009). Using Scrum in Distributed Agile Development: A Multiple Case Study. 2009 Fourth IEEE International Conference on Global Software Engineering, 195–204. https://doi.org/10.1109/ICGSE.2009.27
+
+Paasivaara, M., Lassenius, C., Damian, D., Räty, P., & Schröter, A. (2013). Teaching students global software engineering skills using distributed Scrum. 2013 35th International Conference on Software Engineering (ICSE), 1128–1137. https://doi.org/10.1109/ICSE.2013.6606664
+
+The Scrum Guide. (2020). Scrum.Org. Retrieved from https://www.scrum.org/resources/scrum-guide
+
