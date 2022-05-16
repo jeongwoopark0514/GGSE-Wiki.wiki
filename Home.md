@@ -39,7 +39,21 @@ Another general cultural difference is language. While English is the standard l
 
 From research it can be concluded that the attitude towards time spent on working and deadlines are opposed to each other. At the start  of a project, people from the Middle-East will spend time getting to know each other, while people from the US are more focused on the deadline and start working quickly with less focus on getting to know their colleagues (Patel, Lawson-Johnson & Patel, 2009). This influences the outcome of the final product as the team did not understand each other from the beginning and thus leads to complexities in communication and collaboration.
 
-**Mitigation of cultural differences related to communication, coordination and control**
+**Mitigation of problems caused by cultural differences related to communication, coordination and control**
+The socio-technical nature of software development makes interaction complex when culture differs, such as behaviour, beliefs, values and patterns. The paper above contributes twelve practices derived from nineteen different studies provide awareness and understanding of culture to prevent conflict, mistrust and to achieve maximum performance with the available expertise. The paper further proposes specific activity patterns per point for teams to implement in their own work.
+1. “Understand and be aware of cultural differences”, improves communication and coordination by understanding the different backgrounds of members and know what behaviour is and isn’t acceptable in different cultures.
+2. “Make onsite visits”, as a team building exercise for improving trust and socialisations. This improves communication.
+3. “Standardise skills required for global team members”, a diverse team increases understanding, for example by considering language, age, geography and gender. Developer skills and leadership boost control.
+4. “Identify and establish the cultural context of each global team”, understanding cultural differences can be the difference in increased creativity and innovation or dispute and confusion.
+5. “Provide a cultural training”, to improve awareness and thus improve the other points.
+6. “Look out for cultural misunderstanding in requirements”, misinterpretation may cause composed requirements and actual needs to differ. Control of a satisfactory product and communication of needs is improved by looking out for these differences.
+7. “Develop and maintain a cultural knowledge base”.
+8. “Assign a local manager with the skills needed for a global team”, improves all three c’s. Such a manager can be the connection to enhance communication and coordination, gaining more control over the end result.
+9. “Offer english language training sessions”, improves communication.
+10. “Plan how to mitigate issues caused by cultural misunderstanding”, planned actions like repositories and distributed reinforcement teams may address potential problems caused by cultural confusion. Common labour practices and team building also mitigate the potential problems.
+11. “Prepare for distributed meetings”, document issues beforehand and the results from meetings, focus on open conversations. These methods improve coordination.
+12. “Project managers should take into account cultural differences during group exercises”, improve control by preventing misunderstandings and delays.
+
 
 **Scrum phases affected by cultural differences** 
 Agile is a manifesto that is like a compass. One can always adhere to the Agile methodology, by following its principles, no matter the method. One of the agile methods is Scrum. 
@@ -62,6 +76,8 @@ Patel, D., Lawson-Johnson, C., & Patel, S. (2009, August). The effect of cultura
 Van Solingen, R. (2022). GSE101x - Cultural Differences [PowerPoint slides]. Brightspace. https://brightspace.tudelft.nl/d2l/le/content/400588/viewContent/2421271/View <br/>
 
 Abrahamsson, Pekka & Salo, Outi & Ronkainen, Jussi & Warsta, Juhani. (2002). Agile Software Development Methods: Review and Analysis. Proc. Espoo 2002. 3-107. 
+
+Marinho, M., Luna, A., Beecham, S. (2018). Global Software Development: Practices for Cultural Differences. In: , et al. Product-Focused Software Process Improvement. PROFES 2018. Lecture Notes in Computer Science(), vol 11271. Springer, Cham. https://doi-org.tudelft.idm.oclc.org/10.1007/978-3-030-03673-7_22
 
 Šmite, D., Moe, N.B., Ågerfalk, P.J. (2010). Fundamentals of Agile Distributed Software Development. In: Šmite, D., Moe, N., Ågerfalk, P. (eds) Agility Across Time and Space. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-12442-6_1
 
