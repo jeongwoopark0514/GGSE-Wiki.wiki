@@ -1,7 +1,6 @@
 Welcome to the GGSE-Wiki wiki! <br/>
-_< Short introduction here >_
 
-**Agile in distributed settings** >
+**Agile in distributed settings** 
 
 Agile is a well-known term in software engineering, but what is it exactly? Based on the article (), call software development methodology is agile when software development is incremental (small software releases, with rapid cycles), cooperative (customer and developers working constantly together with close communication), straightforward (the method itself is easy to learn and to modify, well documented), and adaptive (able to make last moment changes) [https://arxiv.org/abs/1709.08439]. 
 
@@ -13,7 +12,7 @@ Unfortunately, there is no fixed agile method to apply to distributed setting as
 3. Adjust work schedules to reduce time-related issues coming from the time differences.
 4. Use message boards or Wiki instead of email.
  
-**Challenges in agile development in a distributed setting** > Irene
+**Challenges in agile development in a distributed setting** 
 
 There are challenges coming from the distributed environment itself. Distributed settings bring problems such as Strategic issues, Cultural issues, Inadequate communication, Knowledge management, Project and process management issues, Technical issues, and Risk Management [https://arxiv.org/ftp/arxiv/papers/1006/1006.1955.pdf]. 
 
@@ -26,7 +25,7 @@ There are also challenges coming from the compatibility between agile and distri
 
 Besides these issues, there are other challenges such as lack of team cohesion, formal and informal agreement, and so on [https://cacm.acm.org/magazines/2006/10/5816-can-distributed-software-development-be-agile/fulltext].
 
-**Common cultural differences in distributed SE development** > Samantha <br/>
+**Common cultural differences in distributed SE development**  
 Distributed software engineering comes with the collaboration of people with different cultures and habits. This means that the ability to cover these cultural differences can lead to better understanding within a team..
 Hofstede made a distinction of six types of cultural dimensions (Van Solingen, 2022).
 * Power distance index: to what level do individuals accept hierarchy and use of powers within the organisation?
@@ -40,9 +39,9 @@ Another general cultural difference is language. While English is the standard l
 
 From research it can be concluded that the attitude towards time spent on working and deadlines are opposed to each other. At the start  of a project, people from the Middle-East will spend time getting to know each other, while people from the US are more focused on the deadline and start working quickly with less focus on getting to know their colleagues (Patel, Lawson-Johnson & Patel, 2009). This influences the outcome of the final product as the team did not understand each other from the beginning and thus leads to complexities in communication and collaboration.
 
-**Mitigation of cultural differences related to communication, coordination and control** > Eduard
+**Mitigation of cultural differences related to communication, coordination and control**
 
-**Scrum phases affected by cultural differences** > Mirijam
+**Scrum phases affected by cultural differences** 
 Agile is a manifesto that is like a compass. One can always adhere to the Agile methodology, by following its principles, no matter the method. One of the agile methods is Scrum. 
 
 Scrum is an empirical approach, that uses a backlog, containing a list of items that need to be implemented. The whole development process consists of sprints which are development cycles. The Sprint consist of Scrum events; in the Sprint planning, the issues that are to be worked in during the sprint are discussed. At the end of each Sprint is the Sprint review and Sprint retrospective. During the review the outcome of the Sprint is inspected and future adaptations are determined. The purpose of the Sprint retrospective is to plan ways to increase quality and effectiveness. Lastly, there are daily scrums during which progress toward the Sprint Goal is inspected and the Sprint Backlog is adapted as necessary, adjusting the upcoming planned work. 
@@ -60,4 +59,10 @@ In the following cultural differences are commonly present in distributed SE dev
 [https://onlinelibrary.wiley.com/doi/abs/10.1002/spip.402?casa_token=d8IgrRjctt0AAAAA:XthAK8YYhyJA4gzyUF-ikku49cqJyslddaPmtOQC4FGl8A6YUoD-kgFcCw7Dz9uJhXK534N0yIvygkk]
 [https://ieeexplore.ieee.org/document/6606664?arnumber=6606664]
 [https://www.researchgate.net/publication/221016340_Using_Scrum_in_Distributed_Agile_Development_A_Multiple_Case_Study]
+
+**References** <br/>
+Dafoulas, G., & Macaulay, L. (2002). Investigating cultural differences in virtual software teams. The Electronic Journal of Information Systems in Developing Countries, 7(1), 1-14. <br/>
+Patel, D., Lawson-Johnson, C., & Patel, S. (2009, August). The effect of cultural differences on software development. In 5th Annual International Conference on Computing and ICT Research (ICCIR) 2009 (pp. 250-263). <br/>
+Van Solingen, R. (2022). GSE101x - Cultural Differences [PowerPoint slides]. Brightspace. https://brightspace.tudelft.nl/d2l/le/content/400588/viewContent/2421271/View <br/>
+
 
