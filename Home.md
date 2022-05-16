@@ -2,11 +2,11 @@ Welcome to the GGSE-Wiki wiki! <br/>
 
 **Agile in distributed settings** 
 
-Agile is a well-known term in software engineering, but what is it exactly? Based on the article (), call software development methodology is agile when software development is incremental (small software releases, with rapid cycles), cooperative (customer and developers working constantly together with close communication), straightforward (the method itself is easy to learn and to modify, well documented), and adaptive (able to make last moment changes) [https://arxiv.org/abs/1709.08439]. 
+Agile is a well-known term in software engineering, but what is it exactly? Based on the article (Abrahamsson et al., 2017), call software development methodology is agile when software development is incremental (small software releases, with rapid cycles), cooperative (customer and developers working constantly together with close communication), straightforward (the method itself is easy to learn and to modify, well documented), and adaptive (able to make last moment changes). 
 
-While lots of companies are adopting agile methodology, globalisation is also taking place in the IT industry. Tight budgets, limited resources, and time constraints have motivated many companies to explore global sourcing [https://link.springer.com/chapter/10.1007/978-3-642-12442-6_1]. As a result, companies could gain more benefits, but also need to face new problems related to communication, coordination, collaboration, etc.
+While lots of companies are adopting agile methodology, globalisation is also taking place in the IT industry. Tight budgets, limited resources, and time constraints have motivated many companies to explore global sourcing (Šmite et al., 2010). As a result, companies could gain more benefits, but also need to face new problems related to communication, coordination, collaboration, etc.
 
-Unfortunately, there is no fixed agile method to apply to distributed setting as of yet  [https://link.springer.com/chapter/10.1007/978-3-642-12442-6_1] due to compatibility issues. We can still learn from additional tips suggested by [https://ieeexplore.ieee.org/abstract/document/4777400?casa_token=G94JtAZngJkAAAAA:exaDOHPgLeTaiKyxCqWhTWCgAgbWVZoj4AO6mcOJiNtvMMbdIhIgxpET9CBVjnKPR9fk3Odk_g].
+Unfortunately, there is no fixed agile method to apply to distributed setting as of yet due to compatibility issues (Šmite et al., 2010). We can still learn from additional tips suggested by (Phalnikar et al., 2009).
 1. Document appropriately whenever necessary.
 2. Customer Proxy should interact and communicate well with both technical and business project members.
 3. Adjust work schedules to reduce time-related issues coming from the time differences.
@@ -14,16 +14,16 @@ Unfortunately, there is no fixed agile method to apply to distributed setting as
  
 **Challenges in agile development in a distributed setting** 
 
-There are challenges coming from the distributed environment itself. Distributed settings bring problems such as Strategic issues, Cultural issues, Inadequate communication, Knowledge management, Project and process management issues, Technical issues, and Risk Management [https://arxiv.org/ftp/arxiv/papers/1006/1006.1955.pdf]. 
+There are challenges coming from the distributed environment itself. Distributed settings bring problems such as Strategic issues, Cultural issues, Inadequate communication, Knowledge management, Project and process management issues, Technical issues, and Risk Management (Shrivastava & Date, 2010). 
 
-There are also challenges coming from the compatibility between agile and distributed setting [same as above]. 
+There are also challenges coming from the compatibility between agile and distributed setting (Shrivastava & Date, 2010). 
 1. Documentation: Offshore organizations favor the detailed requirements or designs are sent offshore to be constructed while agile teams tend to downplay documentation.
 2. Pair programming: This is not possible in distributed environment.
 3. Different working hours: No overlapping working hour can be a problem.
 4. Training on teams: It is hard to train new people when it is fully remote. Cultural differences can also make it more difficult.
 5. Distribution of work: Work distribution should not take place according to the location.
 
-Besides these issues, there are other challenges such as lack of team cohesion, formal and informal agreement, and so on [https://cacm.acm.org/magazines/2006/10/5816-can-distributed-software-development-be-agile/fulltext].
+Besides these issues, there are other challenges such as lack of team cohesion, formal and informal agreement, and so on (Ramesh et al., 2006).
 
 **Common cultural differences in distributed SE development**  
 Distributed software engineering comes with the collaboration of people with different cultures and habits. This means that the ability to cover these cultural differences can lead to better understanding within a team..
@@ -62,7 +62,17 @@ In the following cultural differences are commonly present in distributed SE dev
 
 **References** <br/>
 Dafoulas, G., & Macaulay, L. (2002). Investigating cultural differences in virtual software teams. The Electronic Journal of Information Systems in Developing Countries, 7(1), 1-14. <br/>
+
 Patel, D., Lawson-Johnson, C., & Patel, S. (2009, August). The effect of cultural differences on software development. In 5th Annual International Conference on Computing and ICT Research (ICCIR) 2009 (pp. 250-263). <br/>
+
 Van Solingen, R. (2022). GSE101x - Cultural Differences [PowerPoint slides]. Brightspace. https://brightspace.tudelft.nl/d2l/le/content/400588/viewContent/2421271/View <br/>
 
+Abrahamsson, Pekka & Salo, Outi & Ronkainen, Jussi & Warsta, Juhani. (2002). Agile Software Development Methods: Review and Analysis. Proc. Espoo 2002. 3-107. 
 
+Šmite, D., Moe, N.B., Ågerfalk, P.J. (2010). Fundamentals of Agile Distributed Software Development. In: Šmite, D., Moe, N., Ågerfalk, P. (eds) Agility Across Time and Space. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-12442-6_1
+
+Phalnikar, R., Deshpande, V.S., & Joshi, S.D. (2009). Applying Agile Principles for Distributed Software Development. 2009 International Conference on Advanced Computer Control, 535-539.
+
+Shrivastava, S.V., & Date, H. (2010). Distributed Agile Software Development: A Review. ArXiv, abs/1006.1955.
+
+Ramesh, B., Cao, L., Mohan, K., & Xu, P. (2006). Can distributed software development be agile? Commun. ACM, 49, 41-46.
